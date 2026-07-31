@@ -81,13 +81,11 @@ Features include:
 
 ---
 
-## 📈 GitHub Stats
+## 📌 Featured Projects
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=voltiyo&show_icons=true&theme=tokyonight"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltiyo&layout=compact&theme=tokyonight"/>
-</p>
-
+* 🍽️ ServeFlow — Modern restaurant management platform 🔗 [View Website](https://serveflow.pro)
+* 🌐 More projects coming soon...
+* 
 ---
 
 ## 🔥 GitHub Streak
